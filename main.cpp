@@ -6,6 +6,7 @@
 #include <limits> // para poder usar a função "numeric_limits" na função limpabuffer()
 using namespace std;
 
+
 // ==== Definição da Struct ====
 struct Filme {
     string titulo;
@@ -31,7 +32,7 @@ int main()
 
     char opcao;
     const int MAX = 10;
-    Filme movies[MAX];
+    Filme movies[MAX]; // vetor de struct de nome movies, com capacidade para adicinar MAX (10) filmes.
     int qtd = 0;
 
     selecionaOpcao(opcao);
@@ -102,7 +103,7 @@ void selecionaOpcao(char &op) {
          << " [1] Cadastrar novo filme\n"
          << " [2] Listar todos os filmes\n"
          << " [3] Mostrar filme com maior arrecadação\n"
-         << " [4] Mostrar arrecadação total (sobrecarga)\n"
+         << " [4] Mostrar arrecadação total\n"
          << "---------------------------------------------\n"
          << " [x] Pressione qualquer outra tecla para sair\n"
          << "=============================================\n>";
